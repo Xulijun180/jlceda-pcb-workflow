@@ -9,7 +9,7 @@
 在 Codex 中输入「请从 https://github.com/Xulijun180/jlceda-pcb-workflow 安装根目录的 Skill」。也可用 PowerShell 安装到默认用户目录。
 
 ~~~powershell
-git clone --branch v7.0.0 https://github.com/Xulijun180/jlceda-pcb-workflow.git "$HOME/.codex/skills/jlceda-pcb-workflow"
+git clone --branch v7.0.0-pack.1 https://github.com/Xulijun180/jlceda-pcb-workflow.git "$HOME/.codex/skills/jlceda-pcb-workflow"
 Set-Location "$HOME/.codex/skills/jlceda-pcb-workflow"
 python scripts/jlc.py --version
 ~~~
