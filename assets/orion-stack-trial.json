@@ -1,0 +1,64 @@
+{
+  "units": "mil",
+  "stackupConsistent": true,
+  "copperLayers": [
+    1,
+    15,
+    16,
+    2
+  ],
+  "stackup": {
+    "unit": "mil",
+    "layers": [
+      {
+        "layerId": 1,
+        "kind": "copper",
+        "zIndex": 1000,
+        "thickness": 1.379,
+        "permittivity": 0
+      },
+      {
+        "layerId": 361,
+        "kind": "dielectric",
+        "zIndex": 1001,
+        "thickness": 6.299,
+        "permittivity": 4.5
+      },
+      {
+        "layerId": 15,
+        "kind": "copper",
+        "zIndex": 1002,
+        "thickness": 1.378,
+        "permittivity": 0
+      },
+      {
+        "layerId": 362,
+        "kind": "dielectric",
+        "zIndex": 1003,
+        "thickness": 44.094,
+        "permittivity": 4.5
+      },
+      {
+        "layerId": 16,
+        "kind": "copper",
+        "zIndex": 1004,
+        "thickness": 1.378,
+        "permittivity": 0
+      },
+      {
+        "layerId": 363,
+        "kind": "dielectric",
+        "zIndex": 1005,
+        "thickness": 6.299,
+        "permittivity": 4.5
+      },
+      {
+        "layerId": 2,
+        "kind": "copper",
+        "zIndex": 9000,
+        "thickness": 1.378,
+        "permittivity": 0
+      }
+    ]
+  }
+}
