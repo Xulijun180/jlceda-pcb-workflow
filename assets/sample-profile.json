@@ -1,0 +1,56 @@
+{
+  "pcbId": "YOUR_PCB_ID",
+  "circuit": {
+    "firmware": {
+      "R1.1": "TEST_A",
+      "R2.2": "TEST_B"
+    },
+    "approved": {
+      "R1": [
+        "0603WAF1002T5E"
+      ],
+      "R2": [
+        "0603WAF1002T5E"
+      ]
+    }
+  },
+  "integrity": {
+    "layerCount": 2,
+    "nets": {
+      "TEST_A": {
+        "minWidthMil": 10,
+        "maxVias": 0,
+        "allowedLayers": [
+          1
+        ]
+      }
+    },
+    "equalGroups": [
+      {
+        "nets": [
+          "TEST_A",
+          "TEST_B"
+        ],
+        "maxSkewMil": 1
+      }
+    ]
+  },
+  "loads": {
+    "pcbId": "YOUR_PCB_ID",
+    "confirmed_endpoints_only": true,
+    "thickness_um": 35,
+    "cases": [
+      {
+        "name": "sample",
+        "net": "TEST_A",
+        "ref": "R1.1",
+        "terminals": {
+          "R2.1": -0.001
+        },
+        "limits": {
+          "drop_mV": 1
+        }
+      }
+    ]
+  }
+}

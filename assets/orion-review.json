@@ -1,0 +1,120 @@
+{
+  "pcbId": "YOUR_PCB_ID",
+  "stackRules": {
+    "planes": {
+      "15": "GND",
+      "16": "3V3"
+    },
+    "dielectricMm": [
+      0.0994,
+      1.2696,
+      0.0994
+    ],
+    "toleranceMm": 0.01
+  },
+  "signalPairs": [
+    {
+      "nets": [
+        "USB_DP",
+        "USB_DM"
+      ],
+      "layer": 1,
+      "plane": 15,
+      "reference": "GND",
+      "targetOhm": 90,
+      "tolerancePct": 10,
+      "minOverlapMil": 10,
+      "maxGapMil": 80,
+      "maxViaDelta": 0,
+      "marginMil": 0
+    }
+  ],
+  "powerBudget": {
+    "regulators": [
+      {
+        "inPin": "U2.1",
+        "outPin": "U2.5",
+        "groundPin": "U2.2",
+        "input": "VBUS",
+        "output": "3V3",
+        "ground": "GND",
+        "vinMin": 4.75,
+        "vinMax": 5.25,
+        "vout": 3.3,
+        "tolerancePct": 2,
+        "dropoutV": 0.4,
+        "iqA": 0.0001,
+        "ratedA": 0.6,
+        "inputDropV": 0.005,
+        "outputDropV": 0.005,
+        "loadMinV": 3,
+        "loadsA": {
+          "logic": 0.05,
+          "transceivers": 0.1
+        },
+        "ambientC": 50,
+        "thetaJA": 200,
+        "limitC": 105,
+        "buckEfficiency": 0.85,
+        "source": "Example stress assumptions only. Replace with project limits and part-specific data."
+      }
+    ],
+    "bias": [
+      {
+        "pullUp": "R9",
+        "pullDown": "R10",
+        "rail": "3V3",
+        "ground": "GND",
+        "a": "RS_A",
+        "b": "RS_B",
+        "supplyMinV": 3.135,
+        "pullMaxOhm": 393.9,
+        "terminationsMinOhm": [
+          118.8,
+          118.8
+        ],
+        "inputMinOhm": 6000,
+        "thresholdV": 0.2,
+        "reserveV": 0.05
+      }
+    ],
+    "decoupling": [
+      {
+        "ic": "U1.24",
+        "cap": "C1.1",
+        "return": "C1.2",
+        "rail": "3V3",
+        "ground": "GND",
+        "maxPinMil": 120,
+        "maxViaMil": 75
+      },
+      {
+        "ic": "U1.36",
+        "cap": "C2.1",
+        "return": "C2.2",
+        "rail": "3V3",
+        "ground": "GND",
+        "maxPinMil": 120,
+        "maxViaMil": 75
+      },
+      {
+        "ic": "U1.48",
+        "cap": "C3.1",
+        "return": "C3.2",
+        "rail": "3V3",
+        "ground": "GND",
+        "maxPinMil": 120,
+        "maxViaMil": 75
+      },
+      {
+        "ic": "U1.9",
+        "cap": "C5.1",
+        "return": "C5.2",
+        "rail": "3V3",
+        "ground": "GND",
+        "maxPinMil": 120,
+        "maxViaMil": 75
+      }
+    ]
+  }
+}

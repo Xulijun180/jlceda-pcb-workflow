@@ -1,0 +1,7 @@
+RC step, 1 ms
+Vstep in 0 PULSE(0 1 0 1n 1n 5m 10m)
+R1 in out 1k
+C1 out 0 1u
+.tran 1u 3m
+.meas tran tau_v FIND v(out) AT=1m
+.end

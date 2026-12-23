@@ -1,0 +1,38 @@
+{
+  "fixture": true,
+  "pass": true,
+  "designChecked": true,
+  "schematic": {
+    "pass": true,
+    "omitted": [],
+    "parts": {
+      "R1": {
+        "value": "1kΩ",
+        "bom": "yes"
+      },
+      "L1": {
+        "value": "1uH",
+        "bom": "yes"
+      },
+      "C1": {
+        "value": "1µF",
+        "bom": "yes"
+      },
+      "U1": {
+        "mpn": "DEMO-BUFFER",
+        "bom": "yes"
+      }
+    },
+    "pins": {
+      "R1.1": "VIN",
+      "R1.2": "A",
+      "L1.1": "A",
+      "L1.2": "B",
+      "C1.1": "B",
+      "C1.2": "GND",
+      "U1.1": "GND",
+      "U1.2": "B",
+      "U1.3": "OUT"
+    }
+  }
+}

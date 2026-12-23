@@ -1,0 +1,19 @@
+mach create
+machine LoadPlatformDescriptionFromString """
+ram: Memory.MappedMemory @ sysbus 0x20000000
+    size: 0x10000
+nvic: IRQControllers.NVIC @ sysbus 0xE000E000
+    -> cpu@0
+cpu: CPU.CortexM @ sysbus
+    cpuType: "cortex-m3"
+    nvic: nvic
+"""
+sysbus WriteDoubleWord 0x20000000 0x2000fff0
+sysbus WriteDoubleWord 0x20000004 0x20000009
+sysbus WriteDoubleWord 0x20000008 0x30012029
+sysbus WriteDoubleWord 0x2000000c 0xe7fee7fe
+cpu VectorTableOffset 0x20000000
+cpu PC 0x20000009
+cpu Step 2
+cpu GetRegister 0
+quit

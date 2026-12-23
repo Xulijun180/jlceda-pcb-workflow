@@ -1,0 +1,17 @@
+{
+  "layer": 1,
+  "referenceLayer": 15,
+  "targetOhm": 90,
+  "tolerancePct": 10,
+  "widthsMil": [
+    7,
+    8,
+    9
+  ],
+  "gapsMil": [
+    8,
+    10,
+    12
+  ],
+  "minClearanceMil": 6
+}

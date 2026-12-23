@@ -1,0 +1,20 @@
+{
+  "fixture": true,
+  "pass": true,
+  "designChecked": true,
+  "schematic": {
+    "pass": true,
+    "omitted": [],
+    "parts": {
+      "D1": {
+        "value": "1N4148",
+        "mpn": "1N4148",
+        "bom": "yes"
+      }
+    },
+    "pins": {
+      "D1.1": "GND",
+      "D1.2": "OUT"
+    }
+  }
+}

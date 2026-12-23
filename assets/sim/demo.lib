@@ -1,0 +1,4 @@
+.subckt DEMO_BUFFER IN OUT REF
+Ebuf OUT REF IN REF 1
+Rbias IN REF 1e12
+.ends DEMO_BUFFER

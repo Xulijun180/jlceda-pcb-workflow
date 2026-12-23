@@ -1,0 +1,35 @@
+{
+  "engine": "circuit",
+  "input": "filter-check.json",
+  "library": "models.json",
+  "ground": "GND",
+  "sources": [
+    {
+      "positive": "VIN",
+      "negative": "GND",
+      "type": "ac",
+      "values": [
+        1
+      ]
+    }
+  ],
+  "analysis": {
+    "type": "ac",
+    "range": [
+      10,
+      10000
+    ],
+    "probes": {
+      "vout": {
+        "net": "OUT",
+        "at": 159.154943
+      }
+    }
+  },
+  "measures": {
+    "vout": [
+      0.706,
+      0.708
+    ]
+  }
+}

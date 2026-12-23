@@ -1,0 +1,5 @@
+interface:
+  display_name: "立创 EDA 专业版 PCB 工作流 7.0"
+  short_description: "在立创 EDA 后台完成外层试布、信号回流和电源裕量复核，核验制造文件"
+  default_prompt: "使用 $jlceda-pcb-workflow 在后台检查指定立创工程的网表、布线与设计规则，列出需要修正的项目。"
+

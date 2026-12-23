@@ -1,0 +1,30 @@
+{
+  "pcbId": "YOUR_PCB_ID",
+  "movable": [
+    "R2"
+  ],
+  "box": [
+    0,
+    0,
+    1000,
+    800
+  ],
+  "gap": 8,
+  "margin": 15,
+  "step": 20,
+  "iterations": 12,
+  "routing": [
+    {
+      "mode": "manual",
+      "nets": [
+        "TEST_A"
+      ]
+    },
+    {
+      "mode": "auto",
+      "nets": [
+        "TEST_B"
+      ]
+    }
+  ]
+}

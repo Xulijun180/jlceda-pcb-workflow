@@ -1,0 +1,41 @@
+{
+  "engine": "circuit",
+  "input": "filter-check.json",
+  "library": "models.json",
+  "ground": "GND",
+  "sources": [
+    {
+      "positive": "VIN",
+      "negative": "GND",
+      "type": "pulse",
+      "values": [
+        0,
+        1,
+        0,
+        1e-9,
+        1e-9,
+        0.005,
+        0.01
+      ]
+    }
+  ],
+  "analysis": {
+    "type": "tran",
+    "range": [
+      0.000001,
+      0.003
+    ],
+    "probes": {
+      "vout": {
+        "net": "OUT",
+        "at": 0.001
+      }
+    }
+  },
+  "measures": {
+    "vout": [
+      0.631,
+      0.633
+    ]
+  }
+}

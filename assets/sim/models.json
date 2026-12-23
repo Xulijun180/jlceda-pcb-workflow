@@ -1,0 +1,17 @@
+{
+  "DEMO-BUFFER": {
+    "subckt": "DEMO_BUFFER",
+    "pins": [
+      "2",
+      "3",
+      "1"
+    ],
+    "terminals": [
+      "IN",
+      "OUT",
+      "REF"
+    ],
+    "sha256": "b17ee9bdce37ee14c21b4006fad844d24a1d6453e6aa405eb79a175cb05a3107",
+    "file": "demo.lib"
+  }
+}

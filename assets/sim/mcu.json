@@ -1,0 +1,1 @@
+{"engine":"renode","input":"mcu.resc","expect":"0x2a"}

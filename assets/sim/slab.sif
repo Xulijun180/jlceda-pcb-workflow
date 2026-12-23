@@ -1,0 +1,37 @@
+Header
+  Mesh DB "." "mesh"
+End
+Simulation
+  Coordinate System = Cartesian 3D
+  Simulation Type = Steady State
+  Steady State Max Iterations = 1
+  Output File = "heat.result"
+End
+Body 1
+  Target Bodies(1) = 1
+  Equation = 1
+  Material = 1
+End
+Equation 1
+  Active Solvers(1) = 1
+End
+Solver 1
+  Equation = Heat Equation
+  Procedure = "HeatSolve" "HeatSolver"
+  Variable = Temperature
+  Linear System Solver = Direct
+  Linear System Direct Method = UMFPack
+End
+Material 1
+  Heat Conductivity = 0.3
+  Density = 1800
+  Heat Capacity = 1000
+End
+Boundary Condition 1
+  Target Boundaries(1) = 1
+  Temperature = 300
+End
+Boundary Condition 2
+  Target Boundaries(1) = 2
+  Temperature = 320
+End

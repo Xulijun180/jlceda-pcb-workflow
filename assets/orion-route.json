@@ -1,0 +1,57 @@
+{
+  "pcbId": "YOUR_PCB_ID",
+  "rect": [
+    0,
+    0,
+    2600,
+    1800
+  ],
+  "order": [
+    "LED_K",
+    "SWDIO",
+    "HSE",
+    "CC1",
+    "CC2",
+    "CANH",
+    "CANL",
+    "RS_A",
+    "RS_B",
+    "CAN_T",
+    "RS_T",
+    "CAN_RX",
+    "CAN_TX",
+    "RX",
+    "TX",
+    "RS_DE",
+    "RS_RX",
+    "RS_TX",
+    "SWCLK",
+    "SWO",
+    "PA0",
+    "PA1",
+    "NRST",
+    "BOOT0",
+    "LED_A",
+    "PB6",
+    "PB7"
+  ],
+  "keepouts": [
+    [
+      395.83,
+      212.46,
+      18
+    ],
+    [
+      624.17,
+      212.46,
+      18
+    ]
+  ],
+  "grid": 4,
+  "width": 8,
+  "junctionWidth": 9,
+  "clearance": 6,
+  "hole": 12,
+  "diameter": 24,
+  "edge": 28
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openEMS>
+ <FDTD NumberOfTimesteps="2500" endCriteria="1e-6">
+  <Excitation Type="0" f0="24000000000" fc="8000000000"/>
+  <BoundaryCond xmin="PML_4" xmax="PML_4" ymin="PML_4" ymax="PML_4" zmin="PML_4" zmax="PML_4"/>
+ </FDTD>
+ <ContinuousStructure CoordSystem="0">
+  <RectilinearGrid DeltaUnit="0.001" CoordSystem="0">
+   <XLines Qty="21">-10,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10</XLines>
+   <YLines Qty="21">-10,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10</YLines>
+   <ZLines Qty="21">-10,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10</ZLines>
+  </RectilinearGrid>
+  <Properties>
+   <Excitation Name="pulse" Type="0" Excite="0,0,1">
+    <Primitives><Box Priority="1"><P1 X="0" Y="0" Z="-1"/><P2 X="0" Y="0" Z="1"/></Box></Primitives>
+   </Excitation>
+   <LumpedElement Name="feed" Direction="2" R="50" Caps="1"><Primitives><Box Priority="2"><P1 X="0" Y="0" Z="-1"/><P2 X="0" Y="0" Z="1"/></Box></Primitives></LumpedElement>
+   <ProbeBox Name="probe" Type="0" Weight="1">
+    <Primitives><Box Priority="1"><P1 X="4" Y="0" Z="-1"/><P2 X="4" Y="0" Z="1"/></Box></Primitives>
+   </ProbeBox>
+  </Properties>
+ </ContinuousStructure>
+</openEMS>
+
+
+

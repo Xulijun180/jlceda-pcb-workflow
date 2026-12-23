@@ -1,0 +1,18 @@
+{
+  "1N4148": {
+    "file": "1N4148.lib",
+    "sha256": "db2ee7a82fd6398c2abb233b03e27f76fa2df1aca33a252adc24696b8764f8a7",
+    "subckt": "1N4148",
+    "pins": [
+      "2",
+      "1"
+    ],
+    "terminals": [
+      "1",
+      "2"
+    ],
+    "package": "SOD 27",
+    "source": "https://raw.githubusercontent.com/PySpice-org/PySpice/master/examples/libraries/diode/switching/1N4148.lib",
+    "installed": true
+  }
+}
